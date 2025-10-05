@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+venv/
+
+# PyCharm / JetBrains
+.idea/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Variables de entorno
+.env
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
