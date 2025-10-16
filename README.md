@@ -116,7 +116,7 @@ cp .env.example .env
 
 ```env
 MONGODB_URI=mongodb+srv://usuario:contraseña@cluster.mongodb.net/?retryWrites=true&w=majority
-DB_NAME=mahoraga
+DB_NAME=db_name
 ```
 
 ### Opciones de Base de Datos
